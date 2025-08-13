@@ -108,3 +108,4 @@
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Tests/obj/Debug/net8.0/Banco.Tests.pdb
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Tests/obj/Debug/net8.0/Banco.Tests.genruntimeconfig.cache
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Tests/obj/Debug/net8.0/ref/Banco.Tests.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Tests/obj/Debug/net8.0/Banco.Tests.sourcelink.json

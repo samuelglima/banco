@@ -37,3 +37,4 @@
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.API/obj/Debug/net8.0/Banco.API.pdb
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.API/obj/Debug/net8.0/Banco.API.genruntimeconfig.cache
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.API/obj/Debug/net8.0/ref/Banco.API.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.API/obj/Debug/net8.0/Banco.API.sourcelink.json

@@ -13,3 +13,4 @@
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/refint/Banco.Infrastructure.dll
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.pdb
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/ref/Banco.Infrastructure.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.sourcelink.json

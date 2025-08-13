@@ -9,3 +9,4 @@
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/refint/Banco.Domain.dll
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/Banco.Domain.pdb
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/ref/Banco.Domain.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/Banco.Domain.sourcelink.json

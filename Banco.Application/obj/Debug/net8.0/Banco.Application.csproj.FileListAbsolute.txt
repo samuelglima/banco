@@ -13,3 +13,4 @@
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/obj/Debug/net8.0/refint/Banco.Application.dll
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/obj/Debug/net8.0/Banco.Application.pdb
 /Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/obj/Debug/net8.0/ref/Banco.Application.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/obj/Debug/net8.0/Banco.Application.sourcelink.json
