@@ -1,0 +1,15 @@
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/bin/Debug/net8.0/Banco.Infrastructure.deps.json
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/bin/Debug/net8.0/Banco.Infrastructure.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/bin/Debug/net8.0/Banco.Infrastructure.pdb
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/bin/Debug/net8.0/Banco.Domain.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/bin/Debug/net8.0/Banco.Domain.pdb
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.csproj.AssemblyReference.cache
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.AssemblyInfoInputs.cache
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.AssemblyInfo.cs
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.In.AAF8A1A5.Up2Date
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/refint/Banco.Infrastructure.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/Banco.Infrastructure.pdb
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/Debug/net8.0/ref/Banco.Infrastructure.dll

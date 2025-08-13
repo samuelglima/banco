@@ -1,0 +1,268 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/samuka/Projetos/Estudos/BancoApp/Banco.API/Banco.API.csproj": {}
+  },
+  "projects": {
+    "/Users/samuka/Projetos/Estudos/BancoApp/Banco.API/Banco.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.API/Banco.API.csproj",
+        "projectName": "Banco.API",
+        "projectPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.API/Banco.API.csproj",
+        "packagesPath": "/Users/samuka/.nuget/packages/",
+        "outputPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/samuka/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/Banco.Application.csproj": {
+                "projectPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/Banco.Application.csproj"
+              },
+              "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/Banco.Infrastructure.csproj": {
+                "projectPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/Banco.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.19, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/Banco.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/Banco.Application.csproj",
+        "projectName": "Banco.Application",
+        "projectPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/Banco.Application.csproj",
+        "packagesPath": "/Users/samuka/.nuget/packages/",
+        "outputPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/samuka/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/Banco.Domain.csproj": {
+                "projectPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/Banco.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/Banco.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/Banco.Domain.csproj",
+        "projectName": "Banco.Domain",
+        "projectPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/Banco.Domain.csproj",
+        "packagesPath": "/Users/samuka/.nuget/packages/",
+        "outputPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/samuka/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/Banco.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/Banco.Infrastructure.csproj",
+        "projectName": "Banco.Infrastructure",
+        "projectPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/Banco.Infrastructure.csproj",
+        "packagesPath": "/Users/samuka/.nuget/packages/",
+        "outputPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/samuka/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/Banco.Domain.csproj": {
+                "projectPath": "/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/Banco.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

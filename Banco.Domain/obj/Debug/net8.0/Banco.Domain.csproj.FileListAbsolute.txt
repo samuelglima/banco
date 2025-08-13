@@ -1,0 +1,11 @@
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/bin/Debug/net8.0/Banco.Domain.deps.json
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/bin/Debug/net8.0/Banco.Domain.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/bin/Debug/net8.0/Banco.Domain.pdb
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/Banco.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/Banco.Domain.AssemblyInfoInputs.cache
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/Banco.Domain.AssemblyInfo.cs
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/Banco.Domain.csproj.CoreCompileInputs.cache
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/Banco.Domain.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/refint/Banco.Domain.dll
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/Banco.Domain.pdb
+/Users/samuka/Projetos/Estudos/BancoApp/Banco.Domain/obj/Debug/net8.0/ref/Banco.Domain.dll
